@@ -34,7 +34,7 @@ FOOTER = f"""<footer><div class="wrap">
     <p style="margin-top:12px">Independent apps that are private by design.</p>
     <p>&copy; <span id="year">2026</span> kssp-apps</p></div>
   <div><h4>Apps</h4><ul>
-    <li><a href="https://kssp-apps.github.io/talkwave-ptt/download/">Talkwave-PTT</a></li>
+    <li><a href="https://kssp-apps.github.io/talkwave-ptt/about/">Talkwave-PTT</a></li>
     <li><a href="https://mysplitit.github.io/">MySplitIt</a></li>
     <li><a href="https://kssp-apps.github.io/cipheron-site/">CipherON</a></li>
     <li><a href="https://kssp-apps.github.io/clearo-app/">Clearo</a></li></ul></div>
