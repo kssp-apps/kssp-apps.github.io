@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ROOT / "tools" / "pages"
 SITE = "https://kssp-apps.github.io/"
 
-MARK = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6fdb"/><stop offset=".55" stop-color="#9a6bff"/><stop offset="1" stop-color="#e0607e"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#kg)"/><path d="M11 8v16M11 16.5 20 8M14.2 13.6 21 24" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>"""
+MARK = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="#16161a" stroke="#ffffff" stroke-opacity=".14"/><rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#f0997b"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#5dcaa5"/><rect x="6.5" y="17" width="8.5" height="8.5" rx="2.4" fill="#afa9ec"/><rect x="17" y="17" width="8.5" height="8.5" rx="4.25" fill="#85b7eb"/></svg>"""
 
 SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 MENU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
