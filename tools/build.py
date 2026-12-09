@@ -37,6 +37,7 @@ FOOTER = f"""<footer><div class="wrap">
     <li><a href="https://kssp-apps.github.io/talkwave-ptt/about/">Talkwave-PTT</a></li>
     <li><a href="https://mysplitit.github.io/">MySplitIt</a></li>
     <li><a href="https://kssp-apps.github.io/cipheron-site/">CipherON</a></li>
+    <li><a href="https://kssp-apps.github.io/tapora-site/">Tapora</a></li>
     <li><a href="https://kssp-apps.github.io/clearo-app/">Clearo</a></li></ul></div>
   <div><h4>Studio</h4><ul>
     <li><a href="/index.html#approach">How we build</a></li>

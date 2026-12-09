@@ -1,7 +1,7 @@
 # kssp-apps.github.io
 
 The parent website for kssp-apps: what we make, our apps, contact, privacy and terms.
-Each app keeps its own site (Talkwave-PTT, MySplitIt, CipherON, Clearo); this site links to them.
+Each app keeps its own site (Talkwave-PTT, MySplitIt, CipherON, Tapora, Clearo); this site links to them.
 
 - Edit page bodies in `tools/pages/*.html` (the header and footer are shared), then run `python3 tools/build.py`.
 - `style.css` and `app.js` are shared by every page. No cookies, analytics or third-party requests.
